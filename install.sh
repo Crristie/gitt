@@ -4,7 +4,6 @@ python=$1
 pypi_index=$2
 shift 2
 
-
 [[ -z $python ]] && python=python3
 [[ -z $pypi_index ]] && pypi_index=https://pypi.vnpy.com
 
